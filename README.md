@@ -12,6 +12,24 @@ La solución está dividida en dos componentes principales:
 - **API REST:** desarrollada en Python con FastAPI y SQLModel, encargada de la lógica de negocio y la persistencia de información en SQLite.
 - **Cliente Java:** desarrollado con Maven y organizado bajo el patrón arquitectónico MVC, encargado de interactuar con el usuario y consumir los servicios de la API.
 
+## Información del proyecto
+
+| **Datos de identificación** | **Detalle** |
+|:---|:---|
+| **Nombre del proyecto** | Sistema de Reservas Hoteleras |
+| **Autora** | Ana Sofía Villalobos Pérez|
+| **Codigo** | 20242020063 |
+| **Versión** | 1.0 |
+| **Tipo de proyecto** | Aplicación cliente-servidor |
+| **Arquitectura** | Modelo-Vista-Controlador (MVC) |
+| **Entorno Java** | NetBeans IDE 28 |
+| **Entorno Python** | PyCharm 2026.2.1 |
+| **Lenguaje del cliente** | Java JDK 25 |
+| **Lenguaje de la API** | Python 3.14.7 |
+| **Framework** | FastAPI |
+| **ORM** | SQLModel |
+| **Base de datos** | SQLite |
+
 ## Objetivos
 
 - Implementar un sistema de gestión de reservas hoteleras.
