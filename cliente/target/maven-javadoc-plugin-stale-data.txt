@@ -1,0 +1,54 @@
+-J-Duser.language=
+-J-Duser.country=
+@options
+@packages
+--no-fonts
+-classpath
+'C:/Users/Usuario/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.21.4/jackson-databind-2.21.4.jar;C:/Users/Usuario/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.21/jackson-annotations-2.21.jar;C:/Users/Usuario/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.21.4/jackson-core-2.21.4.jar;C:/Users/Usuario/.m2/repository/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.21.4/jackson-datatype-jsr310-2.21.4.jar'
+-encoding
+'UTF-8'
+-protected
+--release
+25
+-sourcepath
+'C:/SOFIA/SOFIA/UNIVERSIDAD/UNIVERSIDAD/UNIVERSIDAD/QUINTO SEMESTRE/PROGRAMCION AVANZADA/ENTREGA FINAL API/SistemaReservaHotelera/cliente/cliente/src/main/java'
+-author
+-bottom
+'Copyright &#169; 2026. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'C:/SOFIA/SOFIA/UNIVERSIDAD/UNIVERSIDAD/UNIVERSIDAD/QUINTO SEMESTRE/PROGRAMCION AVANZADA/ENTREGA FINAL API/SistemaReservaHotelera/cliente/cliente/target/reports/apidocs'
+-docencoding
+'UTF-8'
+-doctitle
+'Cliente Sistema de Reservas de Hotel 1.0.0 API'
+-use
+-version
+-windowtitle
+'Cliente Sistema de Reservas de Hotel 1.0.0 API'
+main.java.edu.poo.hotel.controller
+main.java.edu.poo.hotel
+main.java.edu.poo.hotel.model
+main.java.edu.poo.hotel.repository
+main.java.edu.poo.hotel.view
+C:\Users\Usuario\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.21.4\jackson-databind-2.21.4.jar = 1796183401614
+C:\Users\Usuario\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.21\jackson-annotations-2.21.jar = 1796183401906
+C:\Users\Usuario\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.21.4\jackson-core-2.21.4.jar = 1796183401753
+C:\Users\Usuario\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jsr310\2.21.4\jackson-datatype-jsr310-2.21.4.jar = 1796290584989
+C:\SOFIA\SOFIA\UNIVERSIDAD\UNIVERSIDAD\UNIVERSIDAD\QUINTO SEMESTRE\PROGRAMCION AVANZADA\ENTREGA FINAL API\SistemaReservaHotelera\cliente\cliente\src\main\java = 1796289946822
+C:\SOFIA\SOFIA\UNIVERSIDAD\UNIVERSIDAD\UNIVERSIDAD\QUINTO SEMESTRE\PROGRAMCION AVANZADA\ENTREGA FINAL API\SistemaReservaHotelera\cliente\cliente\target\reports\apidocs\allclasses-index.html = 1796309962442
+C:\SOFIA\SOFIA\UNIVERSIDAD\UNIVERSIDAD\UNIVERSIDAD\QUINTO SEMESTRE\PROGRAMCION AVANZADA\ENTREGA FINAL API\SistemaReservaHotelera\cliente\cliente\target\reports\apidocs\allpackages-index.html = 1796309962448
+C:\SOFIA\SOFIA\UNIVERSIDAD\UNIVERSIDAD\UNIVERSIDAD\QUINTO SEMESTRE\PROGRAMCION AVANZADA\ENTREGA FINAL API\SistemaReservaHotelera\cliente\cliente\target\reports\apidocs\element-list = 1796309962209
+C:\SOFIA\SOFIA\UNIVERSIDAD\UNIVERSIDAD\UNIVERSIDAD\QUINTO SEMESTRE\PROGRAMCION AVANZADA\ENTREGA FINAL API\SistemaReservaHotelera\cliente\cliente\target\reports\apidocs\help-doc.html = 1796309962509
+C:\SOFIA\SOFIA\UNIVERSIDAD\UNIVERSIDAD\UNIVERSIDAD\QUINTO SEMESTRE\PROGRAMCION AVANZADA\ENTREGA FINAL API\SistemaReservaHotelera\cliente\cliente\target\reports\apidocs\index-all.html = 1796309962494
+C:\SOFIA\SOFIA\UNIVERSIDAD\UNIVERSIDAD\UNIVERSIDAD\QUINTO SEMESTRE\PROGRAMCION AVANZADA\ENTREGA FINAL API\SistemaReservaHotelera\cliente\cliente\target\reports\apidocs\index.html = 1796309962418
+C:\SOFIA\SOFIA\UNIVERSIDAD\UNIVERSIDAD\UNIVERSIDAD\QUINTO SEMESTRE\PROGRAMCION AVANZADA\ENTREGA FINAL API\SistemaReservaHotelera\cliente\cliente\target\reports\apidocs\member-search-index.js = 1796309962458
+C:\SOFIA\SOFIA\UNIVERSIDAD\UNIVERSIDAD\UNIVERSIDAD\QUINTO SEMESTRE\PROGRAMCION AVANZADA\ENTREGA FINAL API\SistemaReservaHotelera\cliente\cliente\target\reports\apidocs\module-search-index.js = 1796309962450
+C:\SOFIA\SOFIA\UNIVERSIDAD\UNIVERSIDAD\UNIVERSIDAD\QUINTO SEMESTRE\PROGRAMCION AVANZADA\ENTREGA FINAL API\SistemaReservaHotelera\cliente\cliente\target\reports\apidocs\overview-summary.html = 1796309962503
+C:\SOFIA\SOFIA\UNIVERSIDAD\UNIVERSIDAD\UNIVERSIDAD\QUINTO SEMESTRE\PROGRAMCION AVANZADA\ENTREGA FINAL API\SistemaReservaHotelera\cliente\cliente\target\reports\apidocs\overview-tree.html = 1796309962412
+C:\SOFIA\SOFIA\UNIVERSIDAD\UNIVERSIDAD\UNIVERSIDAD\QUINTO SEMESTRE\PROGRAMCION AVANZADA\ENTREGA FINAL API\SistemaReservaHotelera\cliente\cliente\target\reports\apidocs\package-search-index.js = 1796309962453
+C:\SOFIA\SOFIA\UNIVERSIDAD\UNIVERSIDAD\UNIVERSIDAD\QUINTO SEMESTRE\PROGRAMCION AVANZADA\ENTREGA FINAL API\SistemaReservaHotelera\cliente\cliente\target\reports\apidocs\search.html = 1796309962499
+C:\SOFIA\SOFIA\UNIVERSIDAD\UNIVERSIDAD\UNIVERSIDAD\QUINTO SEMESTRE\PROGRAMCION AVANZADA\ENTREGA FINAL API\SistemaReservaHotelera\cliente\cliente\target\reports\apidocs\serialized-form.html = 1796309962291
+C:\SOFIA\SOFIA\UNIVERSIDAD\UNIVERSIDAD\UNIVERSIDAD\QUINTO SEMESTRE\PROGRAMCION AVANZADA\ENTREGA FINAL API\SistemaReservaHotelera\cliente\cliente\target\reports\apidocs\tag-search-index.js = 1796309962461
+C:\SOFIA\SOFIA\UNIVERSIDAD\UNIVERSIDAD\UNIVERSIDAD\QUINTO SEMESTRE\PROGRAMCION AVANZADA\ENTREGA FINAL API\SistemaReservaHotelera\cliente\cliente\target\reports\apidocs\type-search-index.js = 1796309962456

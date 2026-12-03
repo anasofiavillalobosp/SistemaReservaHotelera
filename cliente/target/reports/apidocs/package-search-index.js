@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html","k":"18"},{"l":"main.java.edu.poo.hotel"},{"l":"main.java.edu.poo.hotel.controller"},{"l":"main.java.edu.poo.hotel.model"},{"l":"main.java.edu.poo.hotel.repository"},{"l":"main.java.edu.poo.hotel.view"}];updateSearchResults();
