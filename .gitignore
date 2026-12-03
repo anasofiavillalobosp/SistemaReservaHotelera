@@ -1,0 +1,48 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# PyCharm
+.idea/
+
+# Variables de entorno y secretos
+.env
+.env.*
+!.env.example
+
+# Base de datos SQLite
+*.db
+*.sqlite
+*.sqlite3
+
+# Java y Maven
+target/
+*.class
+
+# NetBeans
+nbproject/private/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# Visual Studio Code
+.vscode/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
