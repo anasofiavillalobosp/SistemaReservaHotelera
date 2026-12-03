@@ -186,21 +186,20 @@ El sistema cuenta con cuatro tablas principales:
 
 ## Tecnologías utilizadas
 
-| Tecnología | Uso |
-|---|---|
-| Java JDK 25 | Desarrollo del cliente. |
-| NetBeans IDE 28 | Entorno de desarrollo Java. |
-| Maven | Gestión y construcción del proyecto Java. |
-| Java HttpClient | Comunicación HTTP con la API. |
-| Jackson Databind 2.21.4 | Serialización y deserialización JSON. |
-| Jackson JSR310 2.21.4 | Manejo de tipos de fecha de Java. |
-| Python 3.14.7 | Desarrollo de la API. |
-| PyCharm 2026.2.1 | Entorno de desarrollo Python. |
-| FastAPI | Construcción de la API REST. |
-| SQLModel | Modelado y acceso a los datos. |
-| SQLite | Base de datos relacional. |
-| Swagger UI | Documentación y pruebas de los endpoints. |
-| HTTP / JSON | Comunicación entre el cliente y el servidor. |
+| **Tecnología** | **Versión / Configuración** | **Uso** |
+|:---|:---|:---|
+| Java | JDK 25 | Desarrollo del cliente. |
+| NetBeans IDE | 28 | Entorno de desarrollo Java. |
+| Maven | Según configuración del proyecto | Gestión de dependencias. |
+| Jackson Databind | 2.21.4 | Serialización y deserialización JSON. |
+| Jackson JSR310 | 2.21.4 | Manejo de fechas de Java. |
+| Python | 3.14.7 | Desarrollo de la API. |
+| PyCharm | 2026.2.1 | Entorno de desarrollo Python. |
+| FastAPI | standard | Construcción de la API REST. |
+| SQLModel | 0.0.50 | Modelado y persistencia de datos. |
+| Uvicorn | standard | Servidor ASGI para ejecutar la API. |
+| SQLite | — | Base de datos relacional. |
+| Swagger UI | Integrado con FastAPI | Documentación y pruebas de endpoints. |
 
 ## Estructura general del proyecto
 
