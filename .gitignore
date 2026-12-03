@@ -28,7 +28,9 @@ env/
 # Maven
 /cliente/target/*
 !/cliente/target/site/
+/cliente/target/site/*
 !/cliente/target/site/apidocs/
+/cliente/target/site/apidocs/**
 
 # NetBeans
 nbproject/private/
