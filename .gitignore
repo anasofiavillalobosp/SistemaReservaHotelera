@@ -25,9 +25,10 @@ env/
 *.sqlite
 *.sqlite3
 
-# Java y Maven
-target/
-*.class
+# Maven
+/cliente/target/*
+!/cliente/target/site/
+!/cliente/target/site/apidocs/
 
 # NetBeans
 nbproject/private/
