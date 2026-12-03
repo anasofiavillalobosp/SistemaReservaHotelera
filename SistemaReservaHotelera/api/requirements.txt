@@ -1,3 +1,0 @@
-fastapi[standard]
-sqlmodel==0.0.50
-uvicorn[standard]
